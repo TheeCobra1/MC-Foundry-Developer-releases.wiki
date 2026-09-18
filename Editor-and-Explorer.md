@@ -17,10 +17,10 @@ The **Build output** section at the bottom lists jars in `target` and `build\lib
 
 ## Editor
 
-The code icon on the rail. Tabs across the top, one per file, with a dot when unsaved. Middle-click or the x closes a tab; right-click for **Close others** and **Reveal in Explorer**.
+The code icon on the rail. Tabs across the top, one per file, with a dot when unsaved. The x closes a tab, or Ctrl+W; right-click for **Close others** and **Reveal in Explorer**.
 
 - **Ctrl+S** saves, **Ctrl+Shift+S** saves all, **Ctrl+W** closes.
-- **Ctrl+F** opens find and replace inside the file.
+- **Ctrl+F** opens find inside the file.
 - **Ctrl + mouse wheel** zooms the text. The zoom shows at the bottom right.
 - Each tab keeps its own undo history for as long as it's open.
 - The bottom bar shows the full path and the caret position.

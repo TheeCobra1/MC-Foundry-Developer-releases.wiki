@@ -41,7 +41,6 @@ The window size, position, maximized state, sidebar width and sidebar visibility
 | Ctrl + / Ctrl - / Ctrl 0 | Interface scale |
 | Ctrl + wheel | Editor zoom |
 | Enter (server console) | Send the command |
-| Enter (New plugin form) | Create the plugin |
 
 ## Search box
 

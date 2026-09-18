@@ -14,7 +14,7 @@ Yes. Anything with a `pom.xml` or `build.gradle`. It reads your descriptor and b
 1.8.8 to 26.3 in the pickers. Newer ones work too if you type the API version into the build file yourself.
 
 **Does the test server need a Minecraft account?**
-No. It runs in offline mode by default like any fresh Paper server. Edit `run\server.properties` if you want online mode.
+Not to run it. To join it with a client you need a real Minecraft account, same as any fresh Paper server, unless you set `online-mode=false` in `run\server.properties`.
 
 **Where does the server keep its world?**
 `<project>\run`. Delete that folder for a fresh world. The server jar itself is cached once per version in `%AppData%\MCFoundry\Developer\servers`, so the second project on 26.3 doesn't download it again.
